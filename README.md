@@ -31,6 +31,11 @@ STAGE-1/
 │
 ├── profileBuilder.js
 ├── README.md
+├── step-1-3.png
+├── step-4.png
+├── step-5.png
+├── step-6-7.png
+
 ```
 
 ---
@@ -51,7 +56,7 @@ STAGE-1/
 
 # 🖥️ console output screenshorts
 
-![step 1-3 output](image.png)
+![step 1-3 output](step-1-3.png)
 
 ![step-4 output](step-4.png)
 
