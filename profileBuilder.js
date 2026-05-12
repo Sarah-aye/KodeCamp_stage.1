@@ -60,7 +60,7 @@ const developers = [
 const buildProfileCard = () => {
   console.log("STEP-1\n");
   developers.map((developer) => {
-    const { skills, isAvailable, mentor, ...rest } = developer;
+    const { skills, isAvailable, mentor, ...restOfProps } = developer;
 
     const availabilityCheck = isAvailable ? "Available" : "Not Available";
 
